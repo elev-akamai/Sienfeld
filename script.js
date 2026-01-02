@@ -1,22 +1,22 @@
 const characters = [
   {
     name: "Jerry Seinfeld",
-    image: "https://upload.wikimedia.org/wikipedia/en/f/f3/Jerry_Seinfeld_as_Jerry_Seinfeld.png",
+    image: "images/Jerry.jpeg",
     quote: "I am not a lesbian. I hate men, but I’m not a lesbian."
   },
   {
     name: "George Costanza",
-    image: "https://upload.wikimedia.org/wikipedia/en/0/0b/George_Costanza.jpg",
+    image: "images/George.jpeg",
     quote: "It's not a lie if you believe it."
   },
   {
     name: "Elaine Benes",
-    image: "https://upload.wikimedia.org/wikipedia/en/f/f7/Elaine_benes_seinfeld.jpg",
+    image: "images/Elaine.jpeg",
     quote: "Maybe the dingo ate your baby."
   },
   {
     name: "Cosmo Kramer",
-    image: "https://upload.wikimedia.org/wikipedia/en/3/3f/Cosmo_Kramer.jpg",
+    image: "images/Kramer.jpeg",
     quote: "I'm out there, Jerry, and I'm loving every minute of it!"
   }
 ];
